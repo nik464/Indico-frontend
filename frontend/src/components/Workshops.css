@@ -1,0 +1,241 @@
+/* ===============================
+   RESET (IMPORTANT)
+================================ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* ===============================
+   PAGE
+================================ */
+.workshops-page {
+  background: #f5f7fb;
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ===============================
+   HERO (FULL BLEED – FIX)
+================================ */
+.hero {
+  position: relative;
+  width: 100vw;              /* 🔑 FULL WIDTH */
+  margin-left: calc(-50vw + 50%); /* 🔑 REMOVE LEFT GAP */
+  background: linear-gradient(135deg, #020024, #002b5c, #004aad);
+  color: white;
+  padding: 56px 0 64px;
+}
+
+/* ===============================
+   HERO CONTENT (LEFT ALIGNED)
+================================ */
+.hero-content {
+  max-width: 1200px;
+  padding-left: 64px;   /* 🔑 LEFT ALIGN LIKE DESIGN */
+  padding-right: 24px;
+}
+
+/* ===============================
+   SMALL NIELIT LOGO (TOP-LEFT)
+================================ */
+.hero-logo {
+  position: absolute;
+  top: 24px;
+  left: 32px;
+  width: 80px;
+}
+
+.hero-logo img {
+  width: 100%;
+  height: auto;
+}
+
+/* ===============================
+   HERO TITLE
+================================ */
+.hero h1 {
+  margin: 60px 0 16px;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* ===============================
+   TABS
+================================ */
+.tabs {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.tabs span {
+  opacity: 0.75;
+  cursor: pointer;
+  padding-bottom: 6px;
+}
+
+.tabs .active {
+  opacity: 1;
+  font-weight: 600;
+  border-bottom: 2px solid white;
+}
+
+/* ===============================
+   FILTER BAR
+================================ */
+.filters {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filters input {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: none;
+  min-width: 240px;
+  font-size: 14px;
+}
+
+.apply-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ===============================
+   CONTENT CONTAINER
+================================ */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 48px 24px;
+}
+
+/* ===============================
+   SECTION TITLES
+================================ */
+h2 {
+  margin: 48px 0 24px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* ===============================
+   GRID
+================================ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+/* ===============================
+   CARD
+================================ */
+.workshop-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.workshop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===============================
+   IMAGE
+================================ */
+.workshop-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ===============================
+   BODY
+================================ */
+.workshop-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.workshop-body h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.location,
+.date {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ===============================
+   BUTTON
+================================ */
+.btn {
+  margin-top: auto;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.upcoming {
+  background: #2563eb;
+}
+
+.btn.live {
+  background: #dc2626;
+}
+
+.btn.completed {
+  background: #6b7280;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .hero-content {
+    padding-left: 24px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .filters input,
+  .apply-btn {
+    width: 100%;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}

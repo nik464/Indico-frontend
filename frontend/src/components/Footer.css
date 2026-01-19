@@ -1,0 +1,163 @@
+.footer {
+  background: #223a4f;
+  color: #e5e7eb;
+}
+
+/* TOP */
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr 1fr;
+  gap: 40px;
+  padding: 60px 24px;
+}
+
+/* COLUMNS */
+.footer-col h4 {
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 16px 0;
+}
+
+/* LOGO */
+.footer-logo {
+  height: 56px;                /* slightly bigger */
+  width: auto;
+  margin-bottom: 14px;
+
+  /* 🔑 VISIBILITY FIX */
+  filter: brightness(1.25) contrast(1.15);
+}
+
+/* LINKS */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  text-decoration: underline;
+}
+
+/* SOCIAL */
+/* ===============================
+   SOCIAL ICONS (PROFESSIONAL)
+================================ */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.social-icons a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  transition: all 0.25s ease;
+}
+
+.social-icons a:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.social-icons span {
+  background: #3b82f6;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* GALLERY */
+/* ===============================
+   GALLERY (FIXED SIZE IMAGES)
+================================ */
+
+.footer-gallery div {
+  width: 100%;
+  height: 200 rem;              /* 🔒 CONTROL HEIGHT */
+  border-radius: 6px;
+  overflow: hidden;          /* 🔑 CROPS IMAGE */
+  background: #0f172a;
+}
+
+.footer-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* 🔥 PERFECT CROP */
+  display: block;
+}
+
+
+/* BOTTOM */
+.footer-bottom {
+  background: #1a1a1a;
+  text-align: center;
+  padding: 14px;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+/* EXPLORE LINKS RESET */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+/* Remove default link styling */
+.footer-links a {
+  color: #e5e7eb;           /* same as earlier */
+  text-decoration: none;    /* remove underline */
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+/* Hover effect (same accent color as earlier) */
+.footer-links a:hover {
+  color: #0fe6ee;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+}

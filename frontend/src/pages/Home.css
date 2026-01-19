@@ -1,0 +1,203 @@
+/* ===============================
+   GENERAL
+================================ */
+.home {
+  background: #ffffff;
+}
+
+/* ===============================
+   HERO
+================================ */
+.home .hero-home {
+  background: #1f9bd1;
+  padding: 80px 0;
+  color: white;
+}
+
+.home .hero-content-home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.home .hero-text h1 {
+  font-size: 44px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* BLACK + WHITE TEXT */
+.home .hero-text .dark {
+  color: #000000;
+  font-weight: 700;
+}
+
+.home .hero-text .light {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.home .hero-text p {
+  font-size: 16px;
+  max-width: 480px;
+  margin-bottom: 24px;
+}
+
+.home .cta-btn {
+  background: #22c55e;
+  color: #ffffff;
+  padding: 18px 40px;
+  border-radius: 40px;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.home .hero-image img {
+  max-width: 420px;
+}
+
+/* ===============================
+   SUCCESS
+================================ */
+.home .success {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.home .success h2 {
+  font-size: 28px;
+}
+
+.home .success-sub {
+  font-size: 14px;
+  margin-bottom: 40px;
+  color: #6b7280;
+}
+
+.home .stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.home .stats h3 {
+  font-size: 32px;
+  color: #1f9bd1;
+}
+
+.home .stats p {
+  font-size: 14px;
+}
+
+/* ===============================
+   LEADERS SECTION
+================================ */
+.home .leaders {
+  background: #eef9df;
+  padding: 120px 0;
+}
+
+.home .leaders-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ===============================
+   EACH LEADER ROW (REFERENCE STYLE)
+================================ */
+.home .leader {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+/* PROFILE COLUMN */
+.home .leader-profile {
+  width: 240px;              /* 🔑 fixed column like Bootstrap col-md-3 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.home .leader-profile img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #9be14f;
+  object-fit: cover;
+  margin-bottom: 14px;
+}
+
+.home .leader-profile h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 6px 0 4px;
+}
+
+.home .leader-profile .designation {
+  font-size: 13px;
+  color: #555;
+}
+
+/* QUOTE COLUMN */
+.home .leader blockquote {
+  max-width: 600px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #222;
+  position: relative;
+  padding-left: 40px;
+}
+
+/* GREEN QUOTE MARK */
+.home .leader blockquote::before {
+  content: "“";
+  font-size: 64px;
+  color: #9be14f;
+  position: absolute;
+  left: 0;
+  top: -18px;
+}
+
+/* ===============================
+   ASHWINI (2nd)
+================================ */
+.home .leader:nth-child(2) {
+  flex-direction: row-reverse;   /* 🔑 EXACTLY like reference */
+}
+
+.home .leader:nth-child(2) blockquote {
+  padding-left: 40px;
+}
+
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .home .leader {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home .leader-profile {
+    width: auto;
+  }
+
+  .home .leader blockquote {
+    padding-left: 0;
+    max-width: 100%;
+  }
+
+  .home .leader blockquote::before {
+    display: none;
+  }
+}
+
